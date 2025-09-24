@@ -1,0 +1,3 @@
+/home/yccmx/Projects/Matrix_lib/build/CMakeFiles/app.dir
+/home/yccmx/Projects/Matrix_lib/build/CMakeFiles/edit_cache.dir
+/home/yccmx/Projects/Matrix_lib/build/CMakeFiles/rebuild_cache.dir
